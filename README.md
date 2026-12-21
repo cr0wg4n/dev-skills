@@ -16,6 +16,8 @@
 |-------|--------------|
 | `vue-code-review` | Reviews Vue 3 code against battle-tested guidelines: component structure, Composition API patterns, reactivity pitfalls, and more. |
 | `vue-builder` | Guides you through building Vue apps the right way — folder structure, state management, component design, naming conventions. |
+| `react-code-review` | Reviews React 19 code against guidelines drawn from react.dev and real-world practice: Rules of React, state, effects, hooks, rendering performance, accessibility, and testing. |
+| `react-builder` | Guides you through building React apps the right way: feature structure, component and hook design, state placement, data fetching, and testing. |
 | `ts-code-review` | Reviews TypeScript code for best practices, type safety, and common pitfalls. |
 | `ts-builder` | Helps you build TypeScript projects with proper guidelines, and best practices. |
 | `web-performance-review` | Reviews web application code against performance guidelines: memory leaks, main-thread blocking, code splitting, list keys, bundle size, caching, and more. Returns a graded report with specific fixes. |

@@ -18,6 +18,7 @@ GUIDELINES_DIR="$ROOT/docs/guidelines"
 declare -A TARGETS=(
   ["vue-code-guidelines.md"]="vue-builder vue-code-review"
   ["typescript-code-guidelines.md"]="ts-builder ts-code-review"
+  ["react-code-guidelines.md"]="react-builder react-code-review"
   ["web-performance-guidelines.md"]="web-performance-review"
 )
 
