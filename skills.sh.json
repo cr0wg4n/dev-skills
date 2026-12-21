@@ -19,6 +19,14 @@
       ]
     },
     {
+      "title": "React",
+      "description": "A set of skills designed to build and review React code for quality, maintainability, and adherence to best practices, covering purity, state, effects, hooks, rendering performance, accessibility, and testing.",
+      "skills": [
+        "react-code-review",
+        "react-builder"
+      ]
+    },
+    {
       "title": "Web Performance",
       "description": "A set of skills designed to review web application code for performance problems, such as memory leaks, main-thread blocking, unnecessary re-renders, and large bundles, and to give specific recommendations for fixing them.",
       "skills": [
